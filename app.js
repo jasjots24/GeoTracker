@@ -27,4 +27,7 @@ app.get('/',(req,res,next)=>{
 
 const host = 3000;
 
-server.listen(host);
+server.listen(host,()=>{
+    console.log(`Your server started at http://localhost:${host}`);
+    
+});
